@@ -2,8 +2,6 @@
 
 Este repositório contém o código-fonte do meu Mapa de Carreira profissional.
 
-### [Veja o mapa de carreira ao vivo aqui!](https://ikajira.github.io/mapa-de-carreira/)
-
 ---
 
 ## Sobre este Projeto
